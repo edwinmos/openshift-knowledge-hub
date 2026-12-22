@@ -20,6 +20,6 @@ Please feel free to reach out if you have any questions or need further clarific
 
 ## Download the Original Knowledge-Sharing Document
 
-[View the OpenShift Technical Knowledge Sharing PDF](assets/edwin-moses-openshift-technical-knowledge-sharing.pdf)
+[View the OpenShift Technical Knowledge Sharing PDF](docs/assets/edwin-moses-openshift-technical-knowledge-sharing.pdf)
 
 
