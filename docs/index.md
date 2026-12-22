@@ -5,7 +5,9 @@ Prepared and presented by **R. Edwin Moses**
 
 This knowledge hub organizes the material from the original 19-page *OpenShift Technical Knowledge Sharing* document. The content below follows the source document's terminology and sequence. The original PDF is available for download, including its diagrams and illustrations.
 
-[Download the original 19-page PDF](assets/edwin-moses-openshift-technical-knowledge-sharing.pdf)
+## Technical Documents
+
+- [OpenShift Technical Knowledge Sharing](assets/edwin-moses-openshift-technical-knowledge-sharing.pdf)
 
 ## Learning path
 
