@@ -2,6 +2,21 @@
 
 A MkDocs Material site built from R. Edwin Moses' 19-page OpenShift technical knowledge-sharing PDF.
 
+OpenShift Technical Knowledge Hub
+
+By R. Edwin Moses
+
+About This Knowledge Hub
+
+I have carefully crafted this document to help everyone develop a clear understanding of the core concepts of OpenShift.
+
+While new versions and features are introduced regularly, the fundamental concepts remain largely consistent. These concepts are not limited to OpenShift; they are equally applicable to Kubernetes and other managed Kubernetes platforms such as Amazon EKS, Azure AKS, and Google GKE.
+
+I encourage everyone to take some time to explore this document. Whether you are a beginner or an experienced engineer, I hope it serves as a useful reference in your learning journey.
+
+Please feel free to reach out if you have any questions or need further clarification. I'm always happy to share knowledge and learn together!
+
+
 ## Publish it free with GitHub Pages
 
 1. Create/sign in to a GitHub account.
@@ -17,9 +32,3 @@ A MkDocs Material site built from R. Edwin Moses' 19-page OpenShift technical kn
 pip install -r requirements.txt
 mkdocs serve
 ```
-
-## Before publishing publicly
-
-Review every page and image. Publish only material you own or are authorized to disclose. Remove employer-confidential information, internal hostnames/IPs, credentials, customer data, proprietary diagrams, and any sensitive environment details. This starter preserves the source wording; it has not been independently technically audited.
-
-Google indexing is not immediate or guaranteed. Once the public site is live, submit its URL in Google Search Console and provide a sitemap (`/sitemap.xml`) if needed.
