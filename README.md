@@ -16,6 +16,9 @@ I encourage everyone to take some time to explore this document. Whether you are
 
 Please feel free to reach out if you have any questions or need further clarification. I'm always happy to share knowledge and learn together!
 
+## Download the Original Knowledge-Sharing Document
+
+[View the OpenShift Technical Knowledge Sharing PDF](assets/edwin-moses-openshift-technical-knowledge-sharing.pdf)
 
 ## Publish it free with GitHub Pages
 
