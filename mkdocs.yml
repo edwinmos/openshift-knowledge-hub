@@ -1,0 +1,31 @@
+site_name: OpenShift Technical Knowledge Hub
+site_description: OpenShift platform engineering and administration — technical knowledge sharing by R. Edwin Moses
+site_author: R. Edwin Moses
+site_url: https://YOUR-GITHUB-USERNAME.github.io/openshift-knowledge-hub/
+repo_name: YOUR-GITHUB-USERNAME/openshift-knowledge-hub
+repo_url: https://github.com/YOUR-GITHUB-USERNAME/openshift-knowledge-hub
+edit_uri: edit/main/docs/
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: red
+      accent: blue
+plugins:
+  - search
+nav:
+  - Home: index.md
+  - Technical Reference: reference-guide.md
+  - Original PDF: assets/edwin-moses-openshift-technical-knowledge-sharing.pdf
+markdown_extensions:
+  - admonition
+  - attr_list
+  - pymdownx.details
+  - pymdownx.superfences
